@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masacre de Napalpí</title>
+
+  <!-- Fuentes y CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GSAP para animaciones -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+ <!-- Video de introducción -->
+  <div class="video-container">
+    <video id="introVideo" autoplay muted>
+      <source src="napalpi_vid1.mp4" type="video/mp4">
+      Tu navegador no soporta videos HTML5.
+    </video>
+
+    <button id="activarSonido">Activar sonido 🔊</button>
+    <button id="saltarVideo">Saltar video ⏩</button>
+  </div>
+
+  <!-- MENÚ DE NAVEGACIÓN -->
+  <nav class="menu">
+    <ul>
+      <li><a href="#contexto">Contexto</a></li>
+      <li><a href="#causas">Causas</a></li>
+      <li><a href="#ataque">El Ataque</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#desafio">Desafío</a></li>
+    </ul>
+  </nav>
+
+  <div id="mainContent">
+
+    <!-- CARRUSEL DE IMÁGENES -->
+    <div class="carousel" id="galeria">
+      <img src="fondo1.jpg" class="carousel-img active">
+      <img src="fondo2.jpg" class="carousel-img">
+      <img src="fondo3.jpg" class="carousel-img">
+    </div>
+
+    <!-- SECCIONES DE INFORMACIÓN -->
+<section class="info-section" id="contexto">
+  <div class="text">
+    <h2>Contexto Histórico</h2>
+    <p id="texto-contexto" class="texto-corto">
+      En 1924, en el territorio del Chaco argentino —que en aquel entonces aún no era provincia sino territorio nacional—, se vivía una situación de extrema desigualdad social y económica. Las comunidades originarias, principalmente de los pueblos qom (tobas) y mocovíes, junto con trabajadores criollos, sufrían condiciones laborales abusivas en los obrajes, algodonales y estancias de la región. Estas personas trabajaban largas jornadas por salarios muy bajos o directamente recibían su paga en vales que solo podían usar en los comercios de los mismos patrones, lo que los mantenía en una situación de endeudamiento constante.
+    </p>
+
+    <p id="texto-oculto" class="oculto">
+      El Estado argentino, en lugar de proteger a estas comunidades, actuaba en complicidad con los terratenientes y las empresas privadas, consolidando un sistema de explotación. En ese contexto, los pueblos originarios comenzaron a organizarse para reclamar mejores condiciones de vida, respeto por sus derechos y una distribución más justa de los recursos.
+
+      La situación llegó a un punto crítico en julio de 1924, cuando cientos de indígenas y trabajadores se reunieron en la Reducción Napalpí para reclamar contra los abusos. Sin embargo, el gobierno nacional respondió con una brutal represión: fuerzas policiales y civiles armados rodearon el campamento y abrieron fuego, asesinando a más de un centenar de personas, incluyendo mujeres, ancianos y niños. Este hecho se conoce hoy como la Masacre de Napalpí, uno de los episodios más trágicos y silenciados de la historia argentina del siglo XX.
+
+      Durante décadas, el suceso fue negado o minimizado por las autoridades, hasta que en años recientes el Estado argentino reconoció oficialmente que se trató de un crimen de lesa humanidad, en el marco de un proceso de reparación histórica hacia los pueblos originarios del Chaco.
+    </p>
+
+    <button id="leerMasBtn" class="btn">Leer más</button>
+  </div>
+</section>
+
+
+   <section class="info-section" id="causas">
+  <div class="text">
+    <h2>Causas del Conflicto</h2>
+    <p class="texto-corto">
+      Las causas de la rebelión en Napalpí estuvieron profundamente ligadas a las condiciones de injusticia, explotación y despojo que sufrían las comunidades originarias y los trabajadores rurales en el Chaco durante la década de 1920.
+
+Por un lado, la explotación laboral era una realidad cotidiana. Los pueblos qom, mocovíes y criollos trabajaban en los obrajes, aserraderos y plantaciones de algodón en condiciones inhumanas: largas jornadas, pagos miserables y, en muchos casos, sin dinero en efectivo. Los patrones solían entregar vales o mercadería en lugar de salarios, lo que obligaba a los trabajadores a comprar en los almacenes de las propias empresas, perpetuando un sistema de endeudamiento que los mantenía sometidos.
+
+    </p>
+
+    <p class="texto-oculto" style="display:none;">
+      Por otro lado, la expropiación de tierras fue un factor central. Las comunidades indígenas habían sido desplazadas de sus territorios ancestrales, primero por las campañas militares de fines del siglo XIX y luego por la expansión de la producción algodonera y forestal. El Estado entregó grandes extensiones de tierras a colonos y empresas privadas, dejando a los pueblos originarios confinados en reducciones o reservas, donde perdieron su autonomía y libertad de movimiento.
+
+A todo esto se sumó la represión y el control estatal. En las reducciones, los indígenas eran vigilados y se les impedía salir sin permiso. Los jefes de policía y funcionarios de la Dirección de Tierras trataban a las comunidades como “menores de edad”, negándoles derechos básicos y castigando cualquier intento de protesta o resistencia.
+
+Estas injusticias generaron un profundo malestar que derivó en la organización de una huelga y un levantamiento pacífico, donde los pueblos reclamaban mejores condiciones de trabajo, libertad para moverse y una distribución justa de los recursos. Sin embargo, en lugar de diálogo, el gobierno respondió con una violenta represión, desencadenando la masacre de Napalpí.
+    </p>
+
+    <button class="btn leer-mas">Leer más</button>
+  </div>
+</section>
+
+<section class="info-section" id="ataque">
+  <div class="text">
+    <h2>El Ataque</h2>
+    <p class="texto-corto">
+      El ataque a Napalpí fue brutal y planificado por las autoridades del territorio del Chaco. El 19 de julio de 1924, fuerzas policiales y civiles armadas rodearon la reducción donde se encontraban cientos de indígenas qom, mocovíes y criollos que habían protestado por sus condiciones de vida y trabajo.
+    </p>
+
+    <p class="texto-oculto" style="display:none;">
+      Los hombres, mujeres, ancianos y niños fueron sorprendidos en sus viviendas y en los alrededores del campamento. La represión incluyó disparos directos y ataques indiscriminados, dejando un saldo de más de un centenar de muertos y numerosos heridos. La violencia no solo buscaba castigar la rebelión, sino también intimidar a toda la población indígena de la región, asegurando que no se volvieran a organizar protestas contra los terratenientes y el Estado.
+
+Además del ataque físico, la comunidad sufrió destrucción de sus hogares y pérdida de recursos, como alimentos y pertenencias, lo que agravó aún más las condiciones de supervivencia de los sobrevivientes. Muchos fueron desplazados forzosamente de sus tierras, y los sobrevivientes tuvieron que reconstruir sus vidas en un contexto de miedo y persecución.
+
+Este episodio se convirtió en un símbolo de la violencia estatal hacia los pueblos originarios, y durante décadas fue silenciado y negado por las autoridades. Solo en tiempos recientes se lo ha reconocido oficialmente como un crimen de lesa humanidad, en un intento de reparación histórica hacia las comunidades afectadas.
+    </p>
+
+    <button class="btn leer-mas">Leer más</button>
+  </div>
+</section>
+
+<script>
+// Tomamos todos los botones "Leer más"
+document.querySelectorAll(".leer-mas").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    const oculto = this.previousElementSibling; // toma el <p> de texto oculto
+    if (oculto.style.display === "none") {
+      oculto.style.display = "block";
+      this.textContent = "Leer menos";
+    } else {
+      oculto.style.display = "none";
+      this.textContent = "Leer más";
+    }
+  });
+});
+</script>
+
+
+
+    <!-- QUIZ INTERACTIVO -->
+    <section class="quiz-container" id="quiz">
+      <h2>Quiz Interactivo</h2>
+      <p>Ingresa tu nombre para comenzar:</p>
+      <input type="text" id="playerName" placeholder="Tu nombre">
+      <button id="startQuiz">Comenzar Quiz</button>
+
+      <div id="quiz" class="hidden">
+        <p id="question"></p>
+        <div id="answers"></div>
+        <p id="score"></p>
+      </div>
+    </section>
+
+    <!-- DESAFÍO / SEGUNDO JUEGO -->
+    <section class="challenge-container" id="desafio">
+      <h2>Desafío Napalpí</h2>
+      <p>Selecciona la respuesta correcta para sumar puntos:</p>
+      <div id="challenge">
+        <p id="challengeQuestion"></p>
+        <button class="challenge-btn" data-answer="1"></button>
+        <button class="challenge-btn" data-answer="2"></button>
+        <button class="challenge-btn" data-answer="3"></button>
+        <p id="challengeScore"></p>
+      </div>
+    </section>
+
+    <section id="participacion" class="participacion">
+  <h2>💬 Participá con tu reflexión</h2>
+  <p>Completá las siguientes preguntas y dejá tu nombre o alias. Luego podrás ver las respuestas de otros participantes.</p>
+
+  <form id="respuestaForm">
+    <label for="nombre">Nombre o alias:</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Ej: Ana, Marcos, etc." required>
+
+    <label for="pregunta1">1️⃣ ¿Qué temas aparecen en el poema o cuento que también podríamos encontrar en la historia de Napalpí?</label>
+    <textarea id="pregunta1" name="pregunta1" rows="3" required></textarea>
+
+    <label for="pregunta2">2️⃣ ¿Qué imagen del texto podría simbolizar la masacre o la reparación?</label>
+    <textarea id="pregunta2" name="pregunta2" rows="3" required></textarea>
+
+
+    <button type="submit">Enviar respuesta</button>
+    <p id="mensajeGracias" class="mensaje-gracias"></p>
+
+  </form>
+
+  <div id="respuestasContainer" class="respuestas-container">
+    <h3>🗂️ Respuestas de otros participantes</h3>
+    <ul id="listaRespuestas"></ul>
+  </div>
+</section>
+
+<!-- Vinculación de archivos -->
+<link rel="stylesheet" href="participacion.css">
+
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <div class="footer-content">
+    <p>© 2025 Derechos reservados — Ismael Sena</p>
+
+    <div class="qr-section">
+      <p>Accedé al repositorio completo:</p>
+      <img src="qr_repositorio.png" alt="Código QR — Repositorio Napalpí" id="qrImage">
+      <br>
+      <a href="https://drive.google.com/drive/u/1/folders/1o55EjdG44fisY1MkOIp42OJKbWdkv7OD" target="_blank" class="qr-link">Ir al repositorio 🔗</a>
+    </div>
+  </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="participacion.js" defer></script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  // 🎬 VIDEO DE INTRO
+  const video = document.getElementById('introVideo');
+  const botonSonido = document.getElementById('activarSonido');
+  const botonSaltar = document.getElementById('saltarVideo');
+  const videoContainer = document.querySelector('.video-container');
+
+  botonSonido.addEventListener('click', () => {
+    video.muted = false;
+    video.play();
+    botonSonido.style.display = 'none';
+  });
+
+  botonSaltar.addEventListener('click', () => {
+    video.pause();
+    videoContainer.classList.add('fade-out');
+    setTimeout(() => videoContainer.style.display = 'none', 800);
+  });
+
+  video.addEventListener('ended', () => {
+    videoContainer.classList.add('fade-out');
+    setTimeout(() => videoContainer.style.display = 'none', 800);
+  });
+
+  // 🖼️ CARRUSEL
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.carousel-img');
+  setInterval(() => {
+    slides[currentSlide].classList.remove('active');
+    currentSlide = (currentSlide + 1) % slides.length;
+    slides[currentSlide].classList.add('active');
+  }, 4000);
+
+  // 📖 "LEER MÁS" CONTEXTO
+  const boton = document.getElementById("leerMasBtn");
+  const textoOculto = document.getElementById("texto-oculto");
+  boton.addEventListener("click", () => {
+    if (textoOculto.style.display === "none" || textoOculto.style.display === "") {
+      textoOculto.style.display = "block";
+      boton.textContent = "Leer menos";
+    } else {
+      textoOculto.style.display = "none";
+      boton.textContent = "Leer más";
+    }
+  });
+
+  // 🧩 QUIZ INTERACTIVO
+  const startQuizBtn = document.getElementById('startQuiz');
+  const playerNameInput = document.getElementById('playerName');
+  const quizDiv = document.getElementById('quiz');
+  const questionEl = document.getElementById('question');
+  const answersEl = document.getElementById('answers');
+  const scoreEl = document.getElementById('score');
+
+  let quizIndex = 0, score = 0, playerName = "";
+
+  const quizQuestions = [
+    { q: "¿En qué año ocurrió la Masacre de Napalpí?", options: ["1924", "1918", "1930"], answer: 0 },
+    { q: "¿Dónde se encuentra Napalpí?", options: ["Chaco", "Salta", "Formosa"], answer: 0 },
+    { q: "¿Quiénes fueron atacados?", options: ["Comunidades indígenas", "Soldados", "Ministros"], answer: 0 }
+  ];
+
+  function loadQuiz() {
+    if (quizIndex >= quizQuestions.length) {
+      questionEl.innerHTML = `¡Felicidades ${playerName}! Tu puntaje final es ${score}/${quizQuestions.length}`;
+      answersEl.innerHTML = '';
+      return;
+    }
+    const q = quizQuestions[quizIndex];
+    questionEl.textContent = q.q;
+    answersEl.innerHTML = '';
+    q.options.forEach((opt, i) => {
+      const btn = document.createElement('button');
+      btn.textContent = opt;
+      btn.classList.add('challenge-btn');
+      btn.addEventListener('click', () => {
+        if (i === q.answer) score++;
+        quizIndex++;
+        loadQuiz();
+      });
+      answersEl.appendChild(btn);
+    });
+    scoreEl.textContent = `Puntaje: ${score}/${quizQuestions.length}`;
+  }
+
+  startQuizBtn.addEventListener('click', () => {
+    if (!playerNameInput.value.trim()) return alert("Ingresá tu nombre");
+    playerName = playerNameInput.value.trim();
+    startQuizBtn.style.display = 'none';
+    playerNameInput.style.display = 'none';
+    quizDiv.classList.remove('hidden');
+    loadQuiz();
+  });
+
+  // 🏆 DESAFÍO INTERACTIVO
+  const challengeQuestionEl = document.getElementById('challengeQuestion');
+  const challengeBtns = document.querySelectorAll('.challenge-btn');
+  const challengeScoreEl = document.getElementById('challengeScore');
+  let challengeScore = 0, challengeIndex = 0;
+
+  const challengeQuestions = [
+    { q: "¿Qué grupo fue reprimido en Napalpí?", options: ["Indígenas Qom y Mocoví", "Soldados", "Políticos"], answer: 0 },
+    { q: "¿Cuál fue la principal causa del conflicto?", options: ["Explotación laboral", "Motivos religiosos", "Guerras internas"], answer: 0 }
+  ];
+
+  function loadChallenge() {
+    if (challengeIndex >= challengeQuestions.length) {
+      challengeQuestionEl.textContent = `¡Desafío completado! Puntaje: ${challengeScore}/${challengeQuestions.length}`;
+      challengeBtns.forEach(btn => btn.style.display = 'none');
+      return;
+    }
+    const q = challengeQuestions[challengeIndex];
+    challengeQuestionEl.textContent = q.q;
+    challengeBtns.forEach((btn, i) => {
+      btn.textContent = q.options[i];
+      btn.onclick = () => {
+        if (i === q.answer) challengeScore++;
+        challengeIndex++;
+        loadChallenge();
+      };
+    });
+    challengeScoreEl.textContent = `Puntaje: ${challengeScore}/${challengeQuestions.length}`;
+  }
+
+  loadChallenge();
+
+}); // DOMContentLoaded END
+</script>
+  <script src="script.js" defer></script>
+
+</body>
+
+
+
+</html>
